@@ -130,7 +130,7 @@ In the Life Grid, every cell is one week of your life. Past weeks, this week and
 
 | | Free | Gold ⭐ | Diamond 💎 |
 |---|:---:|:---:|:---:|
-| Monthly price | **0 Toman** | **50,000 Toman** | **100,000 Toman** |
+| Monthly price | **0 Toman** | **79,000 Toman** | **179,000 Toman** |
 | Habits / goals | Up to 5 / 5 | Higher limits | Unlimited |
 | Projects / routines | Up to 3 / 3 | Higher limits | Unlimited |
 | Books | Up to 10 | More room | Unlimited |
@@ -163,7 +163,7 @@ On the [Life OS blog](https://sudolifeos.ir/blog/) (in Persian) I write about li
 <details>
 <summary><b>Is Life OS free to use?</b></summary>
 <br />
-Yes. There is a free plan to get started: up to 5 habits and 5 goals, 3 projects and 3 routines, 10 books, 50 notes and 5 skills. For higher limits and life-quality analytics, choose Gold (50,000 Toman/month) or Diamond (100,000 Toman/month).
+Yes. There is a free plan to get started: up to 5 habits and 5 goals, 3 projects and 3 routines, 10 books, 50 notes and 5 skills. For higher limits and life-quality analytics, choose Gold (79,000 Toman/month) or Diamond (179,000 Toman/month).
 </details>
 
 <details>
