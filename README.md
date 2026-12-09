@@ -4,92 +4,86 @@
 
 # Life OS
 
-### سیستم‌عامل زندگی
+### سیستم‌عامل زندگی — The Operating System for Your Life
 
-**زندگی‌ات را مثل یک سیستم‌عامل مدیریت کن؛ فارسی، راست‌چین و با تقویم شمسی.**
+**Run your life like an operating system — Persian-first, right-to-left, and built on the Jalali calendar.**
 
-کارها، عادت‌ها، هدف‌ها، ژورنال و تقویم زندگی — به‌جای پراکنده بودن در چند اپ،
-همه در یک فضای آرام و یکپارچه، تا هر روز بدانی قدم بعدی چیست.
+Tasks, habits, goals, journaling and a life calendar — instead of being scattered
+across several apps, everything lives in one calm, unified workspace,
+so you always know what the next step is.
 
 <br />
 
 [![Website](https://img.shields.io/badge/Website-sudolifeos.ir-C9A227?style=for-the-badge&labelColor=141414)](https://sudolifeos.ir)
-[![Start free](https://img.shields.io/badge/شروع_رایگان-app.sudolifeos.ir-141414?style=for-the-badge&labelColor=C9A227)](https://app.sudolifeos.ir/register)
-[![Blog](https://img.shields.io/badge/Blog-مقاله‌ها-141414?style=for-the-badge&labelColor=2b2b2b)](https://sudolifeos.ir/blog/)
+[![Start free](https://img.shields.io/badge/Start_free-app.sudolifeos.ir-141414?style=for-the-badge&labelColor=C9A227)](https://app.sudolifeos.ir/register)
+[![Blog](https://img.shields.io/badge/Blog-Articles-141414?style=for-the-badge&labelColor=2b2b2b)](https://sudolifeos.ir/blog/)
 
-![Persian RTL](https://img.shields.io/badge/فارسی-RTL-C9A227?style=flat-square&labelColor=141414)
-![Jalali calendar](https://img.shields.io/badge/تقویم-شمسی-C9A227?style=flat-square&labelColor=141414)
-![No install](https://img.shields.io/badge/بدون_نصب-در_مرورگر-C9A227?style=flat-square&labelColor=141414)
-![Free plan](https://img.shields.io/badge/پلن_رایگان-دارد-C9A227?style=flat-square&labelColor=141414)
+![Persian RTL](https://img.shields.io/badge/Persian-RTL-C9A227?style=flat-square&labelColor=141414)
+![Jalali calendar](https://img.shields.io/badge/Calendar-Jalali-C9A227?style=flat-square&labelColor=141414)
+![No install](https://img.shields.io/badge/No_install-In_the_browser-C9A227?style=flat-square&labelColor=141414)
+![Free plan](https://img.shields.io/badge/Free_plan-Available-C9A227?style=flat-square&labelColor=141414)
 
 <br />
 
 <a href="https://sudolifeos.ir">
-  <img src="https://sudolifeos.ir/assets/og-image.png" alt="Life OS — سیستم‌عامل زندگی" width="860" />
+  <img src="https://sudolifeos.ir/assets/og-image.png" alt="Life OS — The Operating System for Your Life" width="860" />
 </a>
 
 <sub>
-<a href="#life-os-چیست">Life OS چیست؟</a> ·
-<a href="#سیستم-چطور-کار-میکند">سیستم چطور کار می‌کند</a> ·
-<a href="#تقویم-زندگی--life-grid">تقویم زندگی</a> ·
-<a href="#امکانات">امکانات</a> ·
-<a href="#پلنها">پلن‌ها</a> ·
-<a href="#از-وبلاگ-بخوان">وبلاگ</a> ·
-<a href="#english-summary">English</a>
+<a href="#what-is-life-os">What is Life OS?</a> ·
+<a href="#how-the-system-works">How the system works</a> ·
+<a href="#life-calendar--life-grid">Life Calendar</a> ·
+<a href="#features">Features</a> ·
+<a href="#plans">Plans</a> ·
+<a href="#from-the-blog">Blog</a>
 </sub>
 
 </div>
 
 ---
 
-<div dir="rtl">
+## What is Life OS?
 
-## Life OS چیست؟
+> Most apps see only one piece of your life: one sees tasks, another habits, another notes.
+> **Life OS puts them all in one system** — on the same calendar you actually live by.
 
-> بیشتر اپ‌ها فقط یک تکه از زندگی را می‌بینند: یکی کارها را، یکی عادت‌ها را، یکی یادداشت‌ها را.
-> **Life OS همه را در یک سیستم می‌نشاند** — با همان تقویمی که با آن زندگی می‌کنی.
+Life OS is a unified Persian workspace for managing everyday life: **tasks and subtasks, habits and routines, goals and projects, the Life Grid, journaling, learning, a library and health tracking** — all on the **Jalali (Solar Hijri) calendar**, with a week that starts on **Saturday** and a right-to-left interface designed from the ground up for Persian speakers, not translated into one.
 
-Life OS یک فضای یکپارچه فارسی برای مدیریت زندگی روزمره است: **کارها و زیرکارها، عادت‌ها و روتین‌ها، هدف‌ها و پروژه‌ها، تقویم زندگی (Life Grid)، ژورنال، یادگیری، کتابخانه و سلامت**؛ همه با **تقویم جلالی (شمسی)**، هفته‌ای که از **شنبه** شروع می‌شود و رابطی راست‌چین که از اول برای فارسی‌زبان‌ها ساخته شده است — نه ترجمه‌شده.
+No installation, straight in the browser, on phone and desktop with one account:
+**[Start with the free plan →](https://app.sudolifeos.ir/register)**
 
-بدون نصب و مستقیم در مرورگر، روی موبایل و کامپیوتر با یک حساب:
-**[شروع با پلن رایگان ←](https://app.sudolifeos.ir/register)**
+### How is it different?
 
-### چرا با بقیه فرق دارد؟
-
-| | اپ‌های معمول مدیریت کار | **Life OS** |
+| | Typical task apps | **Life OS** |
 |---|---|---|
-| تمرکز | فقط لیست کارها | کار، عادت، هدف، ژورنال، یادگیری، سلامت و تقویم زندگی در یک سیستم |
-| تقویم | میلادی، با تبدیل دستی | **شمسی از پایه**؛ هفته از شنبه تا جمعه |
-| زبان و جهت | انگلیسی یا ترجمه | **فارسی و راست‌چین از طراحی اول**؛ حالت انگلیسی هم با تقویم شمسی |
-| نگاه به زمان | امروز و این هفته | از کار امروز تا **هفته‌های تمام عمر** در تقویم زندگی |
-| رشد شخصی | جدا و پراکنده | عادت، هدف، ژورنال و **تحلیل کیفیت زندگی** کنار هم |
+| Focus | Just a task list | Tasks, habits, goals, journal, learning, health and a life calendar in one system |
+| Calendar | Gregorian, converted by hand | **Jalali from the ground up**; Saturday-to-Friday week |
+| Language & direction | English, or a translation | **Persian and RTL by design**; English mode keeps the Jalali calendar |
+| View of time | Today and this week | From today's task to **every week of your lifetime** in the Life Grid |
+| Personal growth | Separate and scattered | Habits, goals, journal and **life-quality analytics** side by side |
 
-## سیستم چطور کار می‌کند
+## How the system works
 
-هر بخش، تکه‌ای از یک حلقه است: هدف، پروژه می‌سازد؛ پروژه به کارهای روزانه می‌رسد؛ عادت‌ها مسیر را نگه می‌دارند؛ ژورنال و تحلیل، حلقه را می‌بندند و قدم بعدی را روشن می‌کنند.
-
-</div>
+Every part is one piece of a loop: a goal creates a project; the project becomes daily tasks; habits keep you on the path; the journal and analytics close the loop and make the next step clear.
 
 ```mermaid
 flowchart LR
-    A["🎯 هدف‌ها"] --> B["🗂 پروژه‌ها"]
-    B --> C["✅ کارها و زیرکارها"]
-    C --> D["📅 امروز · هفته · ماه"]
-    E["🔁 عادت‌ها و روتین‌ها"] --> D
-    D --> F["📓 ژورنال روزانه"]
-    F --> G["📊 تحلیل کیفیت زندگی"]
+    A["🎯 Goals"] --> B["🗂 Projects"]
+    B --> C["✅ Tasks & subtasks"]
+    C --> D["📅 Today · Week · Month"]
+    E["🔁 Habits & routines"] --> D
+    D --> F["📓 Daily journal"]
+    F --> G["📊 Life-quality analytics"]
     G --> A
-    H["🌱 تقویم زندگی"] -.-> A
-    I["📚 یادگیری و کتابخانه"] -.-> E
+    H["🌱 Life Grid"] -.-> A
+    I["📚 Learning & library"] -.-> E
 ```
 
-<div dir="rtl">
+## Life Calendar — Life Grid
 
-## تقویم زندگی — Life Grid
+**See your time, then decide what to do with it.**
 
-**زمان را ببین، بعد برایش تصمیم بگیر.**
-
-در تقویم زندگی، هر خانه یک هفته از عمر است. هفته‌های گذشته، این هفته و هفته‌های پیش رو در یک قاب دیده می‌شوند؛ یادآوری آرامی برای اینکه زمان، ارزشمندترین دارایی توست و تصمیم‌های امروز را باید در مقیاس سال‌ها سنجید، نه فقط امروز.
+In the Life Grid, every cell is one week of your life. Past weeks, this week and the weeks ahead are visible in a single frame — a quiet reminder that time is your most valuable asset, and that today's decisions should be weighed on the scale of years, not just today.
 
 ```text
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
@@ -97,154 +91,130 @@ flowchart LR
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■
 ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■◆□□□□□□□□
-□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
-□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
-□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
-        ■ گذشته      ◆ این هفته      □ پیش رو
+□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+        ■ Past      ◆ This week      □ Ahead
 ```
 
-- **تصویر کلی عمر:** هفته‌های سپری‌شده و باقی‌مانده در یک شبکه ساده و خوانا
-- **اتصال به هدف‌ها:** قدم امروز، در قاب تمام مسیر
-- **یادآوری بدون اضطراب:** طراحی آرام و مینیمال، برای تمرکز روی قدم بعدی
+- **The whole picture:** weeks lived and weeks remaining in one simple, readable grid
+- **Connected to your goals:** today's step, inside the frame of the whole journey
+- **A reminder without anxiety:** a calm, minimal design that keeps the focus on the next step
 
-## امکانات
+## Features
 
-| بخش | چه کاری می‌کند |
+| Area | What it does |
 |---|---|
-| ✅ **کارها و زیرکارها** | کار روزانه با زیرکار و اولویت؛ نمای امروز، هفته و ماه |
-| 🔁 **عادت‌ها و روتین‌ها** | زنجیره عادت و روتین‌های تکرارشونده؛ رفتارهای کوچک، نتیجه‌های ماندگار |
-| 🎯 **هدف‌ها و پروژه‌ها** | هدف بلندمدت، وصل به پروژه قابل اجرا و قدم‌های مرحله‌ای |
-| 🌱 **تقویم زندگی** | هر هفته عمر یک خانه؛ گذشته، امروز و آینده در یک نگاه |
-| 📓 **ژورنال روزانه** | فکرها، تجربه‌ها و درس‌های هر روز؛ با جستجو در یادداشت‌ها |
-| 📊 **تحلیل کیفیت زندگی** | امتیاز حوزه‌های زندگی و پیدا کردن ضعیف‌ترین حلقه *(پلن طلایی و الماس)* |
-| 📚 **یادگیری و کتابخانه** | مهارت‌ها، ساعت مطالعه، کتاب‌ها و یادداشت‌های مطالعه |
-| 🩺 **سلامت** | شاخص‌های سلامت، کنار برنامه روزانه |
-| ⏰ **ساعت و تمرکز** | تایمر تمرکز، کرنومتر، زنگ و ساعت جهانی |
-| 📅 **تقویم جلالی** | همه تاریخ‌ها و برنامه‌ریزی‌ها بر پایه تقویم شمسی |
-| 🌗 **تم روشن و تیره** | هماهنگ با سیستم؛ طراحی شیشه‌ای با جزئیات طلایی |
-| 🌐 **فارسی و انگلیسی** | هر دو زبان، هر دو با تقویم شمسی |
-| 🔒 **حریم خصوصی** | هر کاربر فقط به داده‌های خودش دسترسی دارد؛ خروجی گرفتن و حذف داده از پروفایل |
+| ✅ **Tasks & subtasks** | Daily tasks with subtasks and priorities; today, week and month views |
+| 🔁 **Habits & routines** | Habit streaks and recurring routines; small behaviors, lasting results |
+| 🎯 **Goals & projects** | Long-term goals connected to executable projects and staged steps |
+| 🌱 **Life Grid** | Every week of your life is one cell; past, present and future at a glance |
+| 📓 **Daily journal** | Thoughts, experiences and lessons of each day, with note search |
+| 📊 **Life-quality analytics** | Scores for each area of life, surfacing your weakest link *(Gold and Diamond plans)* |
+| 📚 **Learning & library** | Skills, study hours, books and reading notes |
+| 🩺 **Health** | Health indicators, alongside your daily plan |
+| ⏰ **Clock & focus** | Focus timer, stopwatch, alarms and world clock |
+| 📅 **Jalali calendar** | Every date and plan built on the Solar Hijri calendar |
+| 🌗 **Light & dark themes** | Synced with your system; glass design with gold details |
+| 🌐 **Persian & English** | Both languages, both on the Jalali calendar |
+| 🔒 **Privacy** | Each user accesses only their own data; export and deletion from your profile |
 
-## شروع در سه قدم
+## Get started in three steps
 
-| ۱ | ۲ | ۳ |
+| 1 | 2 | 3 |
 |---|---|---|
-| **حساب بساز** | **کار و عادت ثبت کن** | **هر روز مرور کن** |
-| با ثبت‌نام رایگان وارد فضای شخصی خودت شو؛ نیازی به نصب نیست. | کارهای امروز، یک عادت کوچک و یک هدف مهم را وارد کن تا سیستم شروع به کار کند. | با ژورنال و تقویم زندگی، پیشرفت را ببین و قدم بعدی را آگاهانه انتخاب کن. |
+| **Create an account** | **Add tasks and a habit** | **Review every day** |
+| Sign up free and enter your personal workspace; no installation needed. | Enter today's tasks, one small habit and one important goal, and the system starts working. | Use the journal and Life Grid to see your progress and choose the next step deliberately. |
 
-## پلن‌ها
-
-| | رایگان | طلایی ⭐ | الماس 💎 |
-|---|:---:|:---:|:---:|
-| قیمت ماهانه | **۰ تومان** | **۵۰٬۰۰۰ تومان** | **۱۰۰٬۰۰۰ تومان** |
-| عادت و هدف | تا ۵ و ۵ | سقف بالاتر | نامحدود |
-| پروژه و روتین | تا ۳ و ۳ | سقف بالاتر | نامحدود |
-| کتاب | تا ۱۰ | فضای بیشتر | نامحدود |
-| یادداشت | تا ۵۰ | فضای بیشتر | نامحدود |
-| مهارت | تا ۵ | فضای بیشتر | نامحدود |
-| تحلیل کیفیت زندگی | — | ✅ | ✅ |
-| | [شروع رایگان](https://app.sudolifeos.ir/register) | [انتخاب طلایی](https://app.sudolifeos.ir/register) | [انتخاب الماس](https://app.sudolifeos.ir/register) |
-
-جزئیات و شرایط هر پلن در [صفحه اصلی](https://sudolifeos.ir/#plans) و هنگام ثبت‌نام و ارتقا در داخل برنامه نمایش داده می‌شود.
-
-## از وبلاگ بخوان
-
-در [وبلاگ Life OS](https://sudolifeos.ir/blog/) درباره مدیریت زندگی و بهره‌وری می‌نویسم:
-
-| موضوع | مقاله |
-|---|---|
-| 🧭 مدیریت زندگی | [مدیریت زندگی چیست؟ راهنمای عملی ساختن یک سیستم شخصی](https://sudolifeos.ir/blog/life-management.html) |
-| ☀️ برنامه‌ریزی روزانه | [برنامه‌ریزی روزانه چطور انجام می‌شود؟ روش ساده سه اولویت](https://sudolifeos.ir/blog/daily-planning.html) |
-| 🗓 برنامه‌ریزی هفتگی | [برنامه‌ریزی هفتگی؛ چطور هفته را قبل از شروعش برنده شویم؟](https://sudolifeos.ir/blog/weekly-planning.html) |
-| 📆 تقویم جلالی | [برنامه‌ریزی هفتگی با تقویم جلالی؛ از شنبه تا جمعه](https://sudolifeos.ir/blog/jalali-planning.html) |
-| 🎯 هدف‌گذاری | [هدف‌گذاری درست چطور است؟ از آرزو تا قدم بعدی](https://sudolifeos.ir/blog/goal-setting.html) |
-| 🔁 عادت‌سازی | [چطور یک عادت کوچک را واقعاً ماندگار کنیم؟](https://sudolifeos.ir/blog/habit-building.html) |
-| 📓 ژورنال‌نویسی | [ژورنال‌نویسی روزانه چه فایده‌ای دارد و چطور شروع کنیم؟](https://sudolifeos.ir/blog/journaling.html) |
-| 🔥 تمرکز | [تمرکز عمیق و بهره‌وری؛ چطور کمتر کار کنیم و بیشتر پیش برویم؟](https://sudolifeos.ir/blog/focus-productivity.html) |
-| 📊 کیفیت زندگی | [کیفیت زندگی را چطور بسنجیم و بهتر کنیم؟](https://sudolifeos.ir/blog/life-quality.html) |
-| 🌱 تقویم زندگی | [تقویم زندگی چیست و چرا دیدن هفته‌های عمر تصمیم‌ها را عوض می‌کند؟](https://sudolifeos.ir/blog/life-grid.html) |
-
-## پرسش‌های متداول
-
-<details>
-<summary><b>آیا استفاده از Life OS رایگان است؟</b></summary>
-<br />
-بله. پلن رایگان برای شروع وجود دارد: تا ۵ عادت و ۵ هدف، ۳ پروژه و ۳ روتین، ۱۰ کتاب، ۵۰ یادداشت و ۵ مهارت. برای سقف بالاتر و تحلیل کیفیت زندگی، پلن طلایی (ماهانه ۵۰٬۰۰۰ تومان) یا الماس (ماهانه ۱۰۰٬۰۰۰ تومان) را انتخاب کن.
-</details>
-
-<details>
-<summary><b>آیا Life OS اپلیکیشن موبایل دارد؟</b></summary>
-<br />
-Life OS در مرورگر اجرا می‌شود و نیازی به نصب ندارد؛ روی موبایل و کامپیوتر با همان حساب کار می‌کند.
-</details>
-
-<details>
-<summary><b>تقویم زندگی (Life Grid) چه چیزی را نشان می‌دهد؟</b></summary>
-<br />
-هفته‌های عمر را به صورت یک شبکه تصویری نشان می‌دهد تا گذر زمان و جایگاه امروز را در مسیر کلی زندگی ببینی و برای هفته‌های پیش رو آگاهانه‌تر برنامه‌ریزی کنی.
-</details>
-
-<details>
-<summary><b>داده‌های من چقدر امن است؟</b></summary>
-<br />
-هر کاربر فقط به داده‌های خودش دسترسی دارد و جزئیات نگهداری داده در <a href="https://sudolifeos.ir/privacy/">صفحه حریم خصوصی</a> توضیح داده شده است. امکان خروجی گرفتن و حذف داده‌ها هم در پروفایل وجود دارد.
-</details>
-
-<details>
-<summary><b>چطور شروع کنم؟</b></summary>
-<br />
-کافی است در <a href="https://app.sudolifeos.ir/register">صفحه ثبت‌نام</a> یک حساب بسازی و اولین کار، عادت یا هدف خودت را ثبت کنی. اگر قبلاً حساب داری، از <a href="https://app.sudolifeos.ir/login">صفحه ورود</a> وارد شو.
-</details>
-
-## لینک‌ها
-
-- 🌐 سایت و معرفی: **[sudolifeos.ir](https://sudolifeos.ir)**
-- 🚀 ورود به برنامه: **[app.sudolifeos.ir](https://app.sudolifeos.ir)**
-- ✍️ وبلاگ: **[sudolifeos.ir/blog](https://sudolifeos.ir/blog/)**
-- 👤 درباره من: **[sudolifeos.ir/about](https://sudolifeos.ir/about/)**
-- 📩 تماس: **[sudolifeos.ir/contact](https://sudolifeos.ir/contact/)** — info@sudolifeos.ir
-- 🔒 حریم خصوصی: **[sudolifeos.ir/privacy](https://sudolifeos.ir/privacy/)** · 📜 شرایط استفاده: **[sudolifeos.ir/terms](https://sudolifeos.ir/terms/)**
-
-## سازنده
-
-من **سینا محبوب**م و Life OS را خودم می‌سازم و نگه می‌دارم. این مخزن، خانه عمومی پروژه در گیت‌هاب است؛ خود برنامه به‌صورت آنلاین در [sudolifeos.ir](https://sudolifeos.ir) در دسترس است.
-
-اگر Life OS برایت مفید بود، با یک ⭐ در همین مخزن از آن حمایت کن.
-
-> **هفته بعدی زندگی‌ات، از همین حالا شروع می‌شود.**
-
-</div>
-
----
-
-## English summary
-
-**Life OS** is a Persian-first life management system — an operating system for your life. Tasks and subtasks, habits and routines, goals and projects, journaling, learning, a library and health tracking live in one calm workspace, together with a **Life Grid** that shows every week of your lifetime as a single cell, and **life-quality analytics** that surface your weakest area.
-
-It is built from the ground up around the **Jalali (Solar Hijri) calendar**, a **Saturday-start week** and a **right-to-left Persian interface** — not translated into one. An English mode is available and keeps the Jalali calendar. No install: it runs in the browser on phone and desktop with the same account.
+## Plans
 
 | | Free | Gold ⭐ | Diamond 💎 |
 |---|:---:|:---:|:---:|
-| Price | **0 Toman** | **50,000 Toman/mo** | **100,000 Toman/mo** |
-| Habits / goals | 5 / 5 | Higher limits | Unlimited |
-| Projects / routines | 3 / 3 | Higher limits | Unlimited |
-| Books / notes / skills | 10 / 50 / 5 | More room | Unlimited |
+| Monthly price | **0 Toman** | **50,000 Toman** | **100,000 Toman** |
+| Habits / goals | Up to 5 / 5 | Higher limits | Unlimited |
+| Projects / routines | Up to 3 / 3 | Higher limits | Unlimited |
+| Books | Up to 10 | More room | Unlimited |
+| Notes | Up to 50 | More room | Unlimited |
+| Skills | Up to 5 | More room | Unlimited |
 | Life-quality analytics | — | ✅ | ✅ |
+| | [Start free](https://app.sudolifeos.ir/register) | [Choose Gold](https://app.sudolifeos.ir/register) | [Choose Diamond](https://app.sudolifeos.ir/register) |
 
-- 🌐 Website: [sudolifeos.ir](https://sudolifeos.ir)
-- 🚀 App: [app.sudolifeos.ir](https://app.sudolifeos.ir) · [Register free](https://app.sudolifeos.ir/register)
-- ✍️ Blog (Persian): [sudolifeos.ir/blog](https://sudolifeos.ir/blog/)
-- 👤 About: [sudolifeos.ir/about](https://sudolifeos.ir/about/) · 📩 [info@sudolifeos.ir](mailto:info@sudolifeos.ir)
-- 🔒 [Privacy](https://sudolifeos.ir/privacy/) · 📜 [Terms](https://sudolifeos.ir/terms/)
+Plan details and terms are shown on the [homepage](https://sudolifeos.ir/#plans) and inside the app at sign-up and upgrade.
 
-Built and maintained by [Sina Mahboub](https://github.com/sinamahboub). This repository is the project's public home on GitHub; the app itself runs online at [sudolifeos.ir](https://sudolifeos.ir).
+## From the blog
+
+On the [Life OS blog](https://sudolifeos.ir/blog/) (in Persian) I write about life management and productivity:
+
+| Topic | Article |
+|---|---|
+| 🧭 Life management | [What is life management? A practical guide to building a personal system](https://sudolifeos.ir/blog/life-management.html) |
+| ☀️ Daily planning | [How to plan your day: the simple three-priorities method](https://sudolifeos.ir/blog/daily-planning.html) |
+| 🗓 Weekly planning | [Weekly planning: how to win the week before it starts](https://sudolifeos.ir/blog/weekly-planning.html) |
+| 📆 Jalali calendar | [Weekly planning with the Jalali calendar: Saturday to Friday](https://sudolifeos.ir/blog/jalali-planning.html) |
+| 🎯 Goal setting | [How to set goals properly: from a wish to the next step](https://sudolifeos.ir/blog/goal-setting.html) |
+| 🔁 Habit building | [How to make a small habit truly stick](https://sudolifeos.ir/blog/habit-building.html) |
+| 📓 Journaling | [What daily journaling does for you, and how to start](https://sudolifeos.ir/blog/journaling.html) |
+| 🔥 Focus | [Deep focus and productivity: work less, move further](https://sudolifeos.ir/blog/focus-productivity.html) |
+| 📊 Life quality | [How to measure and improve your quality of life](https://sudolifeos.ir/blog/life-quality.html) |
+| 🌱 Life Grid | [What is a life calendar, and why seeing your weeks changes your decisions](https://sudolifeos.ir/blog/life-grid.html) |
+
+## Frequently asked questions
+
+<details>
+<summary><b>Is Life OS free to use?</b></summary>
+<br />
+Yes. There is a free plan to get started: up to 5 habits and 5 goals, 3 projects and 3 routines, 10 books, 50 notes and 5 skills. For higher limits and life-quality analytics, choose Gold (50,000 Toman/month) or Diamond (100,000 Toman/month).
+</details>
+
+<details>
+<summary><b>Does Life OS have a mobile app?</b></summary>
+<br />
+Life OS runs in the browser and needs no installation; it works on phone and desktop with the same account.
+</details>
+
+<details>
+<summary><b>What does the Life Grid show?</b></summary>
+<br />
+It shows the weeks of your life as a visual grid, so you can see time passing and where today sits in the whole journey — and plan the weeks ahead more deliberately.
+</details>
+
+<details>
+<summary><b>How safe is my data?</b></summary>
+<br />
+Each user accesses only their own data, and the details are explained on the <a href="https://sudolifeos.ir/privacy/">privacy page</a>. You can also export or delete your data from your profile.
+</details>
+
+<details>
+<summary><b>How do I get started?</b></summary>
+<br />
+Create an account on the <a href="https://app.sudolifeos.ir/register">sign-up page</a> and add your first task, habit or goal. If you already have an account, use the <a href="https://app.sudolifeos.ir/login">login page</a>.
+</details>
+
+## Links
+
+- 🌐 Website & overview: **[sudolifeos.ir](https://sudolifeos.ir)**
+- 🚀 Open the app: **[app.sudolifeos.ir](https://app.sudolifeos.ir)**
+- ✍️ Blog: **[sudolifeos.ir/blog](https://sudolifeos.ir/blog/)**
+- 👤 About me: **[sudolifeos.ir/about](https://sudolifeos.ir/about/)**
+- 📩 Contact: **[sudolifeos.ir/contact](https://sudolifeos.ir/contact/)** — info@sudolifeos.ir
+- 🔒 Privacy: **[sudolifeos.ir/privacy](https://sudolifeos.ir/privacy/)** · 📜 Terms: **[sudolifeos.ir/terms](https://sudolifeos.ir/terms/)**
+
+## Built by
+
+I'm **Sina Mahboub**, and I build and maintain Life OS myself. This repository is the project's public home on GitHub; the app itself runs online at [sudolifeos.ir](https://sudolifeos.ir).
+
+If Life OS is useful to you, support it with a ⭐ on this repository.
+
+> **The next week of your life starts right now.**
+
+---
 
 <div align="center">
 
 <img src="https://sudolifeos.ir/assets/logo-symbol.png" alt="Life OS" width="56" />
 
-**Life OS — سیستم‌عامل زندگی**
+**Life OS — The Operating System for Your Life**
 
-<sub><a href="https://sudolifeos.ir">sudolifeos.ir</a> · <a href="https://app.sudolifeos.ir/register">شروع رایگان</a> · <a href="https://sudolifeos.ir/blog/">وبلاگ</a></sub>
+<sub><a href="https://sudolifeos.ir">sudolifeos.ir</a> · <a href="https://app.sudolifeos.ir/register">Start free</a> · <a href="https://sudolifeos.ir/blog/">Blog</a></sub>
 
 </div>
